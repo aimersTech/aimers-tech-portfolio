@@ -1,10 +1,8 @@
+import commerceCoreImg from '@/assests/commerce-core.png'
+import foodmanImg from '@/assests/foodman.png'
 import ecomerce from '@/assests/e-comerce.png'
-import taskmanager from '@/assests/task-manager.png'
-import realstate from '@/assests/real-state.png'
-import fitness from '@/assests/fitness.png'
-import content from '@/assests/content-management.png'
-import chatbot from '@/assests/chatbot.png'
 import { StaticImageData } from 'next/image'
+
 export interface Project {
   id: string
   title: string
@@ -15,7 +13,6 @@ export interface Project {
   features: string[]
   gallery: string[]
   liveDemo: string
-  code: string
   category: string
   duration: string
   client: string
@@ -24,153 +21,78 @@ export interface Project {
 export const projectsData: Project[] = [
   {
     id: "1",
-    title: "E-Commerce Platform",
-    description: "A full-stack e-commerce solution with secure payments, inventory management, and admin dashboard",
+    title: "Commerce Core",
+    description:
+      "A full-stack e-commerce platform for curated fashion, bridal collections, festive wear, and everyday essentials with nationwide cash-on-delivery.",
     longDescription:
-      "This comprehensive e-commerce platform revolutionizes online retail with its robust architecture and user-centric design. Built with modern technologies, it provides seamless shopping experiences while offering powerful administrative tools for business owners.",
-    image:ecomerce,
-    technologies: ["React", "Node.js", "MongoDB", "Stripe", "Express", "JWT", "Tailwind CSS"],
+      "Commerce Core is a modern full-stack e-commerce platform built for online retail in Bangladesh, featuring curated fashion, bridal sarees, festive wear, and lifestyle collections. It delivers a bilingual storefront with advanced filtering, wishlist and cart management, and reliable nationwide cash-on-delivery.",
+    image: commerceCoreImg,
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     features: [
-      "Secure payment processing with Stripe integration",
-      "Real-time inventory management system",
-      "Advanced product search and filtering",
-      "Responsive admin dashboard",
-      "User authentication and authorization",
-      "Order tracking and management",
-      "Email notifications and confirmations",
-      "SEO-optimized product pages",
+      "Bilingual storefront (English & Bengali)",
+      "Category, age-group, and price-range filtering",
+      "Shopping cart and wishlist management",
+      "Nationwide Cash on Delivery support",
+      "Product search by title or description",
+      "Customer sign-in and order management",
+      "SEO-optimized product and category pages",
+      "Responsive mobile-first shopping experience",
     ],
-    gallery: ["/person-at-desk.png", "/ecommerce-dashboard.png", "/shopping-cart.png"],
-    liveDemo: "https://ecommerce-demo.vercel.app",
-    code: "https://github.com/example/ecommerce-platform",
-    category: "Full-Stack Development",
+    gallery: [],
+    liveDemo: "https://commercecoreshop.vercel.app/",
+    category: "E-Commerce",
     duration: "3 months",
-    client: "RetailTech Solutions",
+    client: "Commerce Core",
   },
   {
     id: "2",
-    title: "AI Task Manager",
-    description: "Smart task management with AI-powered prioritization and natural language processing",
+    title: "FoodMan",
+    description:
+      "A fast food delivery web app and PWA for ordering biryani, burgers, pizza, and local dishes from top kitchens with fixed zone delivery fees.",
     longDescription:
-      "An intelligent task management system that leverages artificial intelligence to help users organize, prioritize, and complete their work more efficiently. The system learns from user behavior to provide personalized recommendations.",
-    image:taskmanager,
-    technologies: ["Next.js", "OpenAI", "PostgreSQL", "Prisma", "TypeScript", "Tailwind CSS"],
+      "FoodMan is an installable food delivery web application designed for fast, convenient ordering across Dhaka. Users can browse popular dishes and local kitchens, filter by cuisine, manage their cart, and track orders with transparent fixed-zone delivery pricing.",
+    image: foodmanImg,
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PWA"],
     features: [
-      "AI-powered task prioritization",
-      "Natural language task creation",
-      "Smart deadline suggestions",
-      "Productivity analytics and insights",
-      "Team collaboration tools",
-      "Integration with popular calendar apps",
-      "Voice-to-text task input",
-      "Automated progress tracking",
+      "Browse dishes and local kitchens",
+      "Category filtering across popular cuisines",
+      "Search, sort, and filter popular foods",
+      "Fixed zone delivery fee calculation",
+      "Interactive cart and order tracking",
+      "Installable Progressive Web App (PWA)",
+      "User profile and order history",
+      "Mobile-first navigation experience",
     ],
-    gallery: ["/colorful-sticky-notes.png", "/ai-dashboard.png", "/placeholder-ufc24.png"],
-    liveDemo: "https://ai-task-manager.vercel.app",
-    code: "https://github.com/example/ai-task-manager",
-    category: "AI & Machine Learning",
-    duration: "4 months",
-    client: "ProductivityPro Inc.",
+    gallery: [],
+    liveDemo: "https://food-man-mu.vercel.app/",
+    category: "Food Delivery & PWA",
+    duration: "2 months",
+    client: "FoodMan Express",
   },
   {
     id: "3",
-    title: "Fitness Tracker PWA",
-    description: "Progressive web app for fitness tracking with workout plans and push notifications",
+    title: "HisabKitab",
+    description:
+      "All-in-one inventory, sales, purchase, and accounting platform built for shops and retail businesses.",
     longDescription:
-      "A comprehensive fitness tracking progressive web application that helps users achieve their health goals through personalized workout plans, nutrition tracking, and social features.",
-    image:fitness,
-    technologies: ["React", "PWA", "Firebase", "Chart.js", "Service Workers", "Web Push API"],
+      "HisabKitab is an all-in-one business management and accounting platform designed to help shop owners streamline daily operations. It brings inventory tracking, sales, purchases, and financial bookkeeping together in an installable web and mobile experience.",
+    image: ecomerce,
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PWA"],
     features: [
-      "Offline workout tracking capability",
-      "Personalized workout recommendations",
-      "Nutrition and calorie tracking",
-      "Progress visualization with charts",
-      "Social challenges and leaderboards",
-      "Push notifications for reminders",
-      "Wearable device integration",
-      "Custom workout plan creation",
+      "Inventory and stock level management",
+      "Sales and purchase tracking",
+      "Business accounting and ledger management",
+      "Phone number and password authentication",
+      "Installable Progressive Web App (PWA)",
+      "Companion mobile app integration",
+      "Real-time business insights",
+      "Responsive dashboard for shop owners",
     ],
-    gallery: ["/person-exercising.png", "/fitness-dashboard.png", "/workout-tracking-app.png"],
-    liveDemo: "https://fitness-tracker-pwa.vercel.app",
-    code: "https://github.com/example/fitness-tracker-pwa",
-    category: "Mobile Development",
-    duration: "2 months",
-    client: "FitLife Technologies",
-  },
-  {
-    id: "4",
-    title: "Real Estate Dashboard",
-    description: "Analytics dashboard for real estate professionals with data visualization and property management",
-    longDescription:
-      "A powerful analytics dashboard designed for real estate professionals to manage properties, track market trends, and make data-driven decisions with comprehensive reporting tools.",
-    image:realstate,
-    technologies: ["React", "Node.js", "PostgreSQL", "D3.js", "Express", "JWT"],
-    features: [
-      "Interactive property map visualization",
-      "Market trend analysis and reporting",
-      "Client relationship management",
-      "Property valuation tools",
-      "Commission tracking and calculations",
-      "Document management system",
-      "Automated report generation",
-      "Mobile-responsive design",
-    ],
-    gallery: ["/placeholder-ni005.png", "/real-estate-analytics.png", "/property-dashboard.png"],
-    liveDemo: "https://real-estate-dashboard.vercel.app",
-    code: "https://github.com/example/real-estate-dashboard",
-    category: "Data Analytics",
-    duration: "5 months",
-    client: "RealtyMax Group",
-  },
-  {
-    id: "5",
-    title: "Content Management System",
-    description: "Custom CMS with intuitive drag-and-drop interface and seamless workflow for content creators",
-    longDescription:
-      "A modern content management system that empowers content creators with an intuitive interface, powerful editing tools, and seamless publishing workflows for digital content.",
-    image:content,
-    technologies: ["Next.js", "Headless CMS", "Sanity.io", "Vercel", "TypeScript"],
-    features: [
-      "Drag-and-drop content builder",
-      "Real-time collaborative editing",
-      "SEO optimization tools",
-      "Multi-language content support",
-      "Version control and rollback",
-      "Custom field types and templates",
-      "Automated content scheduling",
-      "Performance analytics dashboard",
-    ],
-    gallery: ["/person-writing-content.png", "/cms-editor-interface.png", "/content-dashboard.png"],
-    liveDemo: "https://cms-platform.vercel.app",
-    code: "https://github.com/example/content-management-system",
-    category: "Content Management",
+    gallery: [],
+    liveDemo: "https://hisabkitabweb.vercel.app/",
+    category: "Business & Accounting",
     duration: "3 months",
-    client: "ContentFlow Media",
-  },
-  {
-    id: "6",
-    title: "Chatbot Integration",
-    description: "AI-powered intelligent customer service chatbot with advanced natural language understanding",
-    longDescription:
-      "An advanced AI chatbot solution that provides intelligent customer service with natural language processing, sentiment analysis, and seamless integration with existing business systems.",
-    image:chatbot,
-    technologies: ["Python", "TensorFlow", "React", "Node.js", "NLP", "WebSocket"],
-    features: [
-      "Advanced natural language processing",
-      "Sentiment analysis and emotion detection",
-      "Multi-language support",
-      "Integration with CRM systems",
-      "Conversation analytics and insights",
-      "Escalation to human agents",
-      "Custom training data support",
-      "Real-time response optimization",
-    ],
-    gallery: ["/chat-interface.png", "/chatbot-analytics-dashboard.png", "/conversation-flow.png"],
-    liveDemo: "https://chatbot-integration.vercel.app",
-    code: "https://github.com/example/chatbot-integration",
-    category: "AI & Automation",
-    duration: "4 months",
-    client: "CustomerCare Solutions",
+    client: "HisabKitab",
   },
 ]
 
@@ -181,5 +103,3 @@ export function getProjectById(id: string): Project | undefined {
 export function getProjectsByCategory(category: string): Project[] {
   return projectsData.filter((project) => project.category === category)
 }
-
-

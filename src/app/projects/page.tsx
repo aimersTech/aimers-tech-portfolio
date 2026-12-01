@@ -69,19 +69,6 @@ const ProjectsPage = () => {
                         View Project
                       </Button>
                     </Link>
-                    <Link
-                      href={project.code}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <Button
-                        variant="outline"
-                        size="sm"
-                        className="border-gray-600 text-gray-300 hover:bg-gray-800 px-4 py-2 text-xs bg-transparent cursor-pointer"
-                      >
-                        Code
-                      </Button>
-                    </Link>
                   </div>
                 </div>
               </div>

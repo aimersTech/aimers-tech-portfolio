@@ -4,7 +4,7 @@ import { useParams } from "next/navigation";
 import { getProjectById } from "@/lib/projects-data";
 import { Button } from "@/components/ui/button";
 
-import {ExternalLink, Github, Tag, } from "lucide-react";
+import {ExternalLink, Tag, } from "lucide-react";
 import Image from "next/image";
 
 const ProjectDetails = () => {
@@ -39,15 +39,6 @@ const ProjectDetails = () => {
                   <Button className="bg-cyan-600 hover:bg-cyan-700 text-white px-8 py-3">
                     <ExternalLink className="w-4 h-4 mr-2" />
                     Live Demo
-                  </Button>
-                </a>
-                <a href={project.code} target="_blank" rel="noopener noreferrer">
-                  <Button
-                    variant="outline"
-                    className="border-gray-600 text-gray-300 hover:bg-gray-800 px-8 py-3 bg-transparent"
-                  >
-                    <Github className="w-4 h-4 mr-2" />
-                    View Code
                   </Button>
                 </a>
               </div>
