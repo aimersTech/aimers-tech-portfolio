@@ -1,17 +1,19 @@
-import ContactForm from "@/components/forms/ContactForm";
-import ProjectSection from "@/components/sections/Home/ProjectSection";
-import ExploreInsights from "@/components/sections/Home/ExploreInsights";
+import dynamic from "next/dynamic";
+import HomeBanner from "@/components/Banners/Banner";
+import WhatWeDoSection from "@/components/sections/Home/WhatWeDo";
 import AboutUsSection from "@/components/sections/Home/About";
 import AimersTech from "@/components/sections/Home/AimersTech";
-import OurProcessSection from "@/components/sections/Home/OurProcessSection";
 import TechStackSection from "@/components/sections/Home/TechStackSection";
-import WhatWeDoSection from "@/components/sections/Home/WhatWeDo";
-import HomeBanner from "@/components/Banners/Banner";
-import MeetTheFaces from "@/components/sections/Home/MeetTheFaces";
+import ProjectSection from "@/components/sections/Home/ProjectSection";
+import ExploreInsights from "@/components/sections/Home/ExploreInsights";
+
+const OurProcessSection = dynamic(() => import("@/components/sections/Home/OurProcessSection"));
+const MeetTheFaces = dynamic(() => import("@/components/sections/Home/MeetTheFaces"));
+const ContactForm = dynamic(() => import("@/components/forms/ContactForm"));
 
 export default function Home() {
   return (
-    <div className="">
+    <div>
       <HomeBanner />
       <OurProcessSection />
       <WhatWeDoSection />
@@ -19,10 +21,7 @@ export default function Home() {
       <AimersTech />
       <TechStackSection />
       <ProjectSection />
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 ">
-        {/* resuble components */}
-        <MeetTheFaces />
-      </div>
+      <MeetTheFaces />
       <ExploreInsights />
       <ContactForm />
     </div>

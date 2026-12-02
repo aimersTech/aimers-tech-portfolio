@@ -16,14 +16,13 @@ const InsightsDropdown = ({
 
   return (
     <div
-      className={`xl:block overflow-hidden ${
-        isHovered && "py-[42.25px]"
-      } px-[44.12px] bg-black absolute top-[120px] left-0 w-full ${
-        isHovered ? "h-[469.5px]" : "h-0"
-      } transition-all duration-[400ms] ease-in-out`}
+      className={`xl:block rounded-2xl overflow-hidden ${
+        isHovered ? "py-10 border border-slate-200 shadow-xl" : "py-0 border-0"
+      } px-10 bg-white absolute top-[72px] left-0 w-full ${
+        isHovered ? "h-[380px]" : "h-0"
+      } transition-all duration-300 ease-in-out`}
     >
-      <div className="absolute inset-0 z-0 w-full h-full bg-white/10"></div>
-      <div className="relative z-[100] flex justify-between items-center gap-[145px]">
+      <div className="relative z-[100] flex justify-between items-center gap-24">
         <div className="flex-[3.93] max-w-[392.75px] space-y-10">
           <NavbarDropdownMainMenu
             menuTitle="Insights"

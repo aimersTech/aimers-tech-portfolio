@@ -16,22 +16,22 @@ const NavbarDropdownMainMenu = ({
 }) => {
   return (
     <div>
-      <h2 className="text-text-light-blue text-4xl">{menuTitle}</h2>
+      <h2 className="text-slate-900 font-bold text-3xl tracking-tight">{menuTitle}</h2>
 
-      <p className="mt-6 text-text-light-blue text-lg">
+      <p className="mt-4 text-slate-600 text-base leading-relaxed">
         {menuDescription}
       </p>
 
       <div
-        className={`mt-10 group flex justify-start items-center gap-2.5 hover:gap-[5px] transition-all duration-[400ms] ease-in-out`}
+        className="mt-8 group flex justify-start items-center gap-2.5 hover:gap-3 transition-all duration-300 ease-in-out"
       >
-        <div className="w-[20px] group-hover:w-[25px] transition-all duration-[400ms] ease-in-out">
-          <GreenArrowIcon className="group-hover:!fill-white" />
+        <div className="w-[20px] group-hover:w-[24px] transition-all duration-300 ease-in-out">
+          <GreenArrowIcon className="fill-blue-600 group-hover:fill-blue-700" />
         </div>
         <Link
           onClick={() => setIsHovered(false)}
           href={menuLink}
-          className="text-text-light-blue transition-all duration-[400ms] ease-in-out text-[18px] leading-[130%] font-bold"
+          className="text-blue-600 group-hover:text-blue-700 transition-colors duration-200 text-base font-semibold"
         >
            Overview
         </Link>

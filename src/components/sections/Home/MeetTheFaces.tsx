@@ -16,15 +16,17 @@ const MeetTheFaces = () => {
   const [selectedMember, setSelectedMember] = useState<IAimers | null>(null);
 
   return (
-    <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-white relative">
-      {/* Header Section */}
-      <div className="py-16">
+    <section className="bg-slate-50 text-slate-900 relative py-16 md:py-24 border-b border-slate-100">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 relative z-20">
           <div>
-            <h2 className="text-white text-4xl md:text-5xl font-semibold mb-4 leading-snug">
-              <span className="text-[#00D9FF]">Meet the faces</span> behind <br /> our work
+            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-blue-700 mb-2">
+              Our Team
+            </span>
+            <h2 className="text-slate-900 text-3xl md:text-5xl font-bold tracking-tight mb-4 leading-snug">
+              <span className="text-blue-600">Meet the faces</span> behind <br /> our work
             </h2>
-            <p className="text-gray-300 text-base mb-4 lg:text-lg max-w-4xl leading-relaxed">
+            <p className="text-slate-600 text-base lg:text-lg max-w-3xl leading-relaxed">
               We’re a close-knit team of designers, developers, and innovators who love turning bold ideas into reality.
               From crafting beautiful interfaces to building powerful, scalable systems, we blend creativity and technology
               to deliver solutions that truly make an impact.
@@ -34,7 +36,7 @@ const MeetTheFaces = () => {
           {/* Navigation Arrows — stay side by side */}
           <div className="flex gap-3 mt-6 md:mt-0">
             <button
-              className="swiper-button-prev bg-[#1E1E1E] hover:bg-[#00D9FF] text-white rounded-full p-3 transition-all flex items-center justify-center !static !translate-x-0 !translate-y-0 relative z-30"
+              className="swiper-button-prev bg-white border border-slate-200 hover:bg-blue-600 hover:border-blue-600 hover:text-white text-slate-700 rounded-full p-3 shadow-xs transition-all flex items-center justify-center !static !translate-x-0 !translate-y-0 relative z-30"
               aria-label="Previous"
             >
               <svg
@@ -49,7 +51,7 @@ const MeetTheFaces = () => {
               </svg>
             </button>
             <button
-              className="swiper-button-next bg-[#1E1E1E] hover:bg-[#00D9FF] text-white rounded-full p-3 transition-all flex items-center justify-center !static !translate-x-0 !translate-y-0 relative z-30"
+              className="swiper-button-next bg-white border border-slate-200 hover:bg-blue-600 hover:border-blue-600 hover:text-white text-slate-700 rounded-full p-3 shadow-xs transition-all flex items-center justify-center !static !translate-x-0 !translate-y-0 relative z-30"
               aria-label="Next"
             >
               <svg
@@ -86,11 +88,11 @@ const MeetTheFaces = () => {
               1024: { slidesPerView: 3.2, grid: { rows: 2 }, spaceBetween: 30 },
               1280: { slidesPerView: 3.2, grid: { rows: 2 }, spaceBetween: 30 },
             }}
-            className="pb-16 overflow-visible"
+            className="pb-12 overflow-visible"
           >
             {Aimers.map((member, index) => (
               <SwiperSlide key={index}>
-                <div onClick={() => setSelectedMember(member)}>
+                <div onClick={() => setSelectedMember(member)} className="cursor-pointer">
                   <AvatarCard index={index} member={member} />
                 </div>
               </SwiperSlide>
@@ -104,7 +106,7 @@ const MeetTheFaces = () => {
         member={selectedMember}
         onClose={() => setSelectedMember(null)}
       />
-    </div>
+    </section>
   );
 };
 

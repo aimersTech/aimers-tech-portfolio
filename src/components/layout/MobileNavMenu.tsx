@@ -48,8 +48,8 @@ const MobileNavMenu = ({
       //     : "0px",
       // }}
       style={{ maxHeight: height }}
-      className={`bg-black w-full absolute z-[30] top-[140px] sm:top-[120.45px] left-0 overflow-hidden overflow-y-auto transition-all duration-1000 ease-in-out xl:hidden flex flex-col justify-start items-center ${
-        isOpen && "border-t border-border-light-blue/10"
+      className={`bg-white w-full absolute z-[30] top-[64px] left-0 overflow-hidden overflow-y-auto transition-all duration-500 ease-in-out xl:hidden flex flex-col justify-start items-center shadow-lg ${
+        isOpen && "border-t border-b border-slate-200"
       } nav-scrollbar`}
     >
       <li
@@ -138,11 +138,11 @@ const MobileNavMenu = ({
         </MobileMenuItem>
       </li>
 
-      <li className="pt-2.5 pb-[30px]">
+      <li className="pt-4 pb-8">
         <Link
           onClick={() => setIsOpen && setIsOpen(false)}
-          href="/contact-us"
-          className="px-[30px] py-3 bg-[#FAF8F1] text-nowrap text-text-dark-blue text-base leading-[130%] font-bold rounded-[100px]"
+          href="/contact"
+          className="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-nowrap text-white text-base leading-[130%] font-semibold rounded-full shadow-xs transition-colors"
         >
           Get in touch
         </Link>

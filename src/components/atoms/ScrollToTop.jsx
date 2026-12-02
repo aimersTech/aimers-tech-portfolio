@@ -28,7 +28,8 @@ export default function ScrollToTop() {
             {isVisible && (
                 <button
                     onClick={scrollToTop}
-                    className="fixed bottom-6 right-6 bg-cyan-500 hover:bg-cyan-600 text-white p-3 rounded-full shadow-lg transition-all"
+                    aria-label="Scroll to top"
+                    className="fixed bottom-6 right-6 z-40 bg-white hover:bg-blue-50 text-blue-700 border border-slate-200 hover:border-blue-300 p-3 rounded-full shadow-md transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
                 >
                     <ArrowUp size={20} />
                 </button>

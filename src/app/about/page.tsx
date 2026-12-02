@@ -6,7 +6,7 @@ import WantToJoinUs from '@/components/sections/AboutUs/WantToJoinUs/WantToJoinU
 
 function page() {
   return (
-    <div className='bg-black min-h-screen w-full font-sans'>
+    <div className='bg-white text-slate-900 min-h-screen w-full font-dmsans'>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <TechGlobal />
         <TechStory />

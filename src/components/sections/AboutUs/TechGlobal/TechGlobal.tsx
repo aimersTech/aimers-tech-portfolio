@@ -10,19 +10,22 @@ import Image from 'next/image';
 
 const TechGlobal = () => {
     return (
-        <section className="bg-black text-white mb-[120px] overflow-hidden">
-            <div className="container mx-auto  relative xl:h-[800px]  ">
-                <div className="py-16 lg:pt-[100px] lg:pb-0 relative z-10">
+        <section className="bg-white text-slate-900 mb-16 overflow-hidden">
+            <div className="container mx-auto relative xl:h-[740px]">
+                <div className="py-16 lg:pt-20 lg:pb-0 relative z-10">
                     <div className="grid xl:grid-cols-2 gap-12 xl:gap-16 items-start">
                         {/* Left Content */}
-                        <div className="space-y-8 text-center xl:text-left">
-                            <h1 className="text-[30px] lg:text-[40px] font-bold leading-tight">
-                                <span className="text-cyan-400">Hey!</span>
+                        <div className="space-y-6 text-center xl:text-left">
+                            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-blue-700">
+                                About Us
+                            </span>
+                            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-slate-900">
+                                <span className="text-blue-600">Hey!</span>
                                 <br />
-                                We are <span className="text-cyan-400">Aimers Tech Global</span>
+                                We are <span className="text-blue-600">Aimers Tech Global</span>
                             </h1>
 
-                            <p className="text-gray-300 text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto xl:mx-0">
+                            <p className="text-slate-600 text-base md:text-lg leading-relaxed max-w-2xl mx-auto xl:mx-0">
                                 We are a forward-thinking technology company dedicated to transforming ideas into reality. We specialize in crafting innovative digital solutions that drive business growth and user engagement. Our team blends creativity with cutting-edge technology to solve real-world challenges with precision and impact. Our mission is to empower businesses with technology that inspires progress and delivers impact. Collaboration and creativity are at the heart of everything we build. We don’t just develop products — we craft experiences that shape the future.
                             </p>
                         </div>

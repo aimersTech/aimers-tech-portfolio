@@ -25,7 +25,7 @@ const ChannelDropdownMobile = ({
         index={0}
         activeBgColor="bg-bg-light-green"
         activeTextColor="text-text-dark-green"
-        dropdownMenuLink="/"
+        dropdownMenuLink="https://www.facebook.com/profile.php?id=61578696980378"
         setIsOpen={setIsOpen}
       />
 
@@ -38,7 +38,7 @@ const ChannelDropdownMobile = ({
         index={1}
         activeBgColor="bg-bg-light-green"
         activeTextColor="text-text-dark-green"
-        dropdownMenuLink="/"
+        dropdownMenuLink="https://www.linkedin.com/company/aimers-tech-global"
         setIsOpen={setIsOpen}
       />
 
@@ -51,7 +51,7 @@ const ChannelDropdownMobile = ({
         index={2}
         activeBgColor="bg-bg-light-green"
         activeTextColor="text-text-dark-green"
-        dropdownMenuLink="/"
+        dropdownMenuLink="https://github.com/aimersTech"
         setIsOpen={setIsOpen}
       />
 
@@ -64,7 +64,7 @@ const ChannelDropdownMobile = ({
         index={3}
         activeBgColor="bg-bg-light-green"
         activeTextColor="text-text-dark-green"
-        dropdownMenuLink="/"
+        dropdownMenuLink="https://www.youtube.com/@aimers.tech.global"
         setIsOpen={setIsOpen}
       />
     </div>

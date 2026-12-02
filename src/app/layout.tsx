@@ -8,18 +8,22 @@ import { Toaster } from 'react-hot-toast';
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"], // all weights
+  weight: ["400", "500", "600", "700"],
   variable: "--font-dmSans",
   display: "swap",
 });
 const roboto = Roboto_Serif({
   subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"], // all weights
+  weight: ["400", "600", "700"],
   variable: "--font-roboto",
   display: "swap",
 });
 export const metadata: Metadata = {
-  title: "Aimers Tech",
+  metadataBase: new URL("https://www.aimersglobal.co"),
+  title: {
+    default: "Aimers Tech",
+    template: "%s | Aimers Tech",
+  },
   description: "We build and back exceptional service businesses.",
   openGraph: {
     title: "aimers global",
@@ -41,12 +45,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${roboto.variable} ${dmSans.variable} antialiased`}>
+      <body className={`${roboto.variable} ${dmSans.variable} font-dmsans bg-white text-slate-900 antialiased`}>
         <MainWrapper>
           {children}
         </MainWrapper>
         <ScrollToTop />
-        <Toaster/>
+        <Toaster
+          position="bottom-right"
+          toastOptions={{
+            className: "!bg-white !text-slate-900 !border !border-slate-200 !shadow-lg !rounded-xl",
+          }}
+        />
       </body>
     </html>
   );

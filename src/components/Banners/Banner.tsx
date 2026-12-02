@@ -5,56 +5,64 @@ import Link from "next/link";
 
 export default function HomeBanner() {
   return (
-    <section className="relative container mx-auto pe-4 sm:pe-6 lg:pe-8 w-full text-center text-white pt-28 pb-20 bg-black">
-      {/* Hexagon pattern background (unchanged) */}
-      <div className="absolute inset-0 opacity-70 container mx-auto px-4 sm:px-6 lg:px-8 ">
-        <div className="w-full h-full bg-[linear-gradient(120deg,#0ff_1px,transparent_1px),linear-gradient(60deg,#0ff_1px,transparent_1px)] bg-[length:60px_104px]"></div>
-      </div>
+    <section className="relative w-full overflow-hidden bg-white text-slate-900 pt-20 pb-24 border-b border-slate-100">
+      {/* Subtle light dot grid background */}
+      <div
+        className="absolute inset-0 opacity-60 pointer-events-none"
+        style={{
+          backgroundImage: "radial-gradient(#cbd5e1 1px, transparent 1px)",
+          backgroundSize: "28px 28px",
+        }}
+      />
+      {/* Soft radial ambient accent */}
+      <div className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-[640px] rounded-full bg-gradient-to-r from-sky-100/80 via-cyan-100/60 to-blue-100/80 blur-3xl" />
 
       {/* Content */}
-      <div className="relative max-w-3xl mx-auto px-6">
+      <div className="relative max-w-3xl mx-auto px-6 text-center">
+        <span className="inline-flex items-center gap-2 rounded-full bg-sky-50 border border-sky-200 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-sky-700 mb-6">
+          Innovating Tomorrow, Today
+        </span>
+
         {/* Heading */}
-        <h1 className="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-[#1DE5DB]  to-[#9B8FE4] bg-clip-text text-transparent">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-5 bg-gradient-to-r from-slate-900 via-blue-700 to-sky-500 bg-clip-text text-transparent leading-[1.1]">
           Aimers Tech Global
         </h1>
 
-        {/* Tagline */}
-        <p className="text-base md:text-lg font-semibold tracking-widest mb-4 uppercase text-gray-200">
-          Innovating Tomorrow, Today
-        </p>
-
         {/* Description */}
-        <p className="text-gray-300 mb-8 text-sm md:text-base">
+        <p className="text-slate-600 mb-9 text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
           We transform ideas into powerful digital solutions. From web
           applications to AI integration, we’re your partners in building the
           future of technology.
         </p>
 
         {/* Button */}
-        <div className="flex justify-center">
-          <Link href='/contact'>
-          <button className="relative group px-8 py-3 font-semibold rounded-md border-2 border-cyan-400 text-white overflow-hidden hover:cursor-pointer hover:bg-cyan-400 hover:text-black">
-            <span className="relative z-10 flex items-center gap-2">
-              Get In touch →
-            </span>
-            {/* cyan diagonal corner */}
-            <span className="absolute bottom-0 right-0 w-6 h-6 bg-cyan-400 clip-path-polygon"></span>
-          </button>
+        <div className="flex flex-wrap justify-center gap-4">
+          <Link href="/contact">
+            <button className="px-7 py-3.5 font-semibold rounded-lg bg-blue-600 text-white hover:bg-blue-700 shadow-sm hover:shadow transition-all cursor-pointer">
+              <span className="flex items-center gap-2">
+                Get In touch →
+              </span>
+            </button>
+          </Link>
+          <Link href="/projects">
+            <button className="px-7 py-3.5 font-semibold rounded-lg bg-white text-slate-800 border border-slate-200 hover:border-slate-300 hover:bg-slate-50 shadow-xs transition-all cursor-pointer">
+              View Projects
+            </button>
           </Link>
         </div>
       </div>
 
       {/* Services Section */}
-      <div className="relative  mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:px-9 px-4  ">
+      <div className="relative container mx-auto mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4 sm:px-6 lg:px-8">
         {/* Card 1 */}
-        <div className="bg-gray-800 border-gray-700 border transition-all duration-500 transform hover:-translate-y-2 hover:border-[#1DE5DB]/50 rounded-2xl p-5 md:p-8 shadow-lg text-center ">
-          <div className="w-10 h-10 md:w-14 md:h-14 mx-auto  mb-4 flex items-center justify-center rounded-full bg-cyan-500">
-            <Code2 className="text-white w-5 h-5 md:w-7 md:h-7" />
+        <div className="bg-white border border-slate-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:border-blue-200 rounded-2xl p-6 md:p-8 shadow-xs text-center">
+          <div className="w-12 h-12 mx-auto mb-4 flex items-center justify-center rounded-xl bg-blue-50 border border-blue-100">
+            <Code2 className="text-blue-600 w-6 h-6" />
           </div>
-          <h3 className="text-lg font-bold mb-2 border-b-3 border-[#1DE5DB]  inline-block">
+          <h3 className="text-lg font-semibold text-slate-900 mb-2">
             Web Development
           </h3>
-          <p className="text-gray-300 text-sm leading-relaxed mt-2">
+          <p className="text-slate-600 text-sm leading-relaxed">
             Building robust and scalable web platforms. Leveraging modern
             frameworks to ensure performance and flexibility. Crafting
             user-friendly interfaces with responsive design in mind.
@@ -62,14 +70,14 @@ export default function HomeBanner() {
         </div>
 
         {/* Card 2 */}
-        <div className="bg-gray-800 border-gray-700 border transition-all duration-500 transform hover:-translate-y-2 hover:border-[#1DE5DB]/50 rounded-2xl p-5 md:p-8 shadow-lg text-center ">
-          <div className="w-10 h-10 md:w-14 md:h-14 mx-auto  mb-4 flex items-center justify-center rounded-full bg-pink-500">
-            <Zap className="text-white w-5 h-5 md:w-7 md:h-7" />
+        <div className="bg-white border border-slate-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:border-blue-200 rounded-2xl p-6 md:p-8 shadow-xs text-center">
+          <div className="w-12 h-12 mx-auto mb-4 flex items-center justify-center rounded-xl bg-sky-50 border border-sky-100">
+            <Zap className="text-sky-600 w-6 h-6" />
           </div>
-          <h3 className="text-lg font-bold mb-2 border-b-3 border-[#1DE5DB] inline-block">
+          <h3 className="text-lg font-semibold text-slate-900 mb-2">
             AI Integration
           </h3>
-          <p className="text-gray-300 text-sm leading-relaxed mt-2">
+          <p className="text-slate-600 text-sm leading-relaxed">
             Applying machine learning to real-world problems. Turning complex
             data into intelligent, actionable solutions. Bridging innovation and
             practicality through smart automation.
@@ -77,27 +85,20 @@ export default function HomeBanner() {
         </div>
 
         {/* Card 3 */}
-        <div className="bg-gray-800 border-gray-700 border transition-all duration-500 transform hover:-translate-y-2 hover:border-[#1DE5DB]/50 rounded-2xl p-5 md:p-8 shadow-lg text-center ">
-          <div className="w-10 h-10 md:w-14 md:h-14 mx-auto  mb-4 flex items-center justify-center rounded-full bg-green-500">
-            <Users className="text-white w-5 h-5 md:w-7 md:h-7" />
+        <div className="bg-white border border-slate-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:border-blue-200 rounded-2xl p-6 md:p-8 shadow-xs text-center">
+          <div className="w-12 h-12 mx-auto mb-4 flex items-center justify-center rounded-xl bg-emerald-50 border border-emerald-100">
+            <Users className="text-emerald-600 w-6 h-6" />
           </div>
-          <h3 className="text-lg font-bold mb-2 border-b-3 border-[#1DE5DB] inline-block">
+          <h3 className="text-lg font-semibold text-slate-900 mb-2">
             MVP Launch
           </h3>
-          <p className="text-gray-300 text-sm leading-relaxed mt-2">
+          <p className="text-slate-600 text-sm leading-relaxed">
             Helping startups go from idea to launch. Fueling innovation with
             agile development and bold design. Empowering founders to build
             fast, launch smart, and grow confidently.
           </p>
         </div>
       </div>
-
-      {/* Custom clip-path for button corner */}
-      <style jsx>{`
-        .clip-path-polygon {
-          clip-path: polygon(100% 0, 0% 100%, 100% 100%);
-        }
-      `}</style>
     </section>
   );
 }

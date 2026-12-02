@@ -11,7 +11,6 @@ import ServicesDropdown from "./ServicesDropdown";
 import AboutUsDropdown from "./AboutUsDropdown";
 import ChannelsDropdown from "./ChannelsDropdown";
 import MobileNavMenu from "./MobileNavMenu";
-import { div } from "framer-motion/client";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -54,23 +53,22 @@ const Navbar = () => {
   };
 
   return (
-    <header className="relative z-[999] sm:pt-[40.45px]">
+    <header className="sticky top-0 z-[999] bg-white/85 backdrop-blur-md border-b border-slate-200/80">
       <nav
         ref={navRef}
-        className="relative z-[100] px-5 py-6 xl:py-0 lg:py-4 md:py-4  lg:px-5 xl:px-8 min-[1400px] 
-        max-w-[1608px] mx-auto bg-white/5 backdrop-blur-md backdrop-saturate-150 border-b border-t border-white/20 shadow-lg 
-        flex justify-between items-center rounded-[100px]"
+        className="relative z-[100] container mx-auto px-4 sm:px-6 lg:px-8 py-3 xl:py-0 flex justify-between items-center"
       >
         {/* Logo */}
         <Link href="/" className="lg:py-[5px] md:py-1">
-          <div className="flex justify-center items-center ">
+          <div className="flex justify-center items-center gap-2">
             <Image
               src={logo}
               alt="Aimers Tech Global Logo"
-              className="w-[60px] h-[40.6px] sm:w-[70.85px] sm:h-[50px]"
+              priority
+              className="w-[46px] h-[34px] sm:w-[54px] sm:h-[40px] object-contain"
             />
 
-            <h1 className="text-white font-dmsans font-bold text-[20px] sm:text-md md:text-lg lg:text-[22px] relative right-1">
+            <h1 className="text-slate-900 font-dmsans font-bold text-[20px] sm:text-md md:text-lg lg:text-[22px] tracking-tight">
               Aimers Tech
             </h1>
           </div>
@@ -135,10 +133,10 @@ const Navbar = () => {
             <MenuItem href="/blogs">Insights</MenuItem>
           </li>
 
-          <li className="py-[30px]">
+          <li className="py-[22px]">
             <Link
               href="/contact"
-              className="px-[30px] py-3 bg-[#FAF8F1] text-nowrap text-text-dark-blue hover:bg-bg-toxic-blue hover:text-white text-base leading-[130%] font-bold rounded-[100px]"
+              className="px-6 py-2.5 bg-blue-600 text-nowrap text-white hover:bg-blue-700 text-sm leading-[130%] font-semibold rounded-full shadow-xs transition-colors"
             >
               Get in touch
             </Link>
@@ -147,8 +145,9 @@ const Navbar = () => {
 
         {/* Mobile Menu Button */}
         <button
-          className={`xl:hidden ${isOpen ? "bg-bg-dark-purple" : "bg-bg-light-blue"
-            } w-[38px] h-[38px] rounded-full flex justify-center items-center`}
+          aria-label={isOpen ? "Close menu" : "Open menu"}
+          className={`xl:hidden ${isOpen ? "bg-slate-900 text-white" : "bg-slate-100 text-slate-800 border border-slate-200"
+            } w-[38px] h-[38px] rounded-full flex justify-center items-center transition-colors`}
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? (
@@ -157,9 +156,9 @@ const Navbar = () => {
             </div>
           ) : (
             <div className="space-y-[5px]">
-              <div className="w-[16.66px] h-[2px] bg-bg-minty-blue rounded-full"></div>
-              <div className="w-[16.66px] h-[2px] bg-bg-minty-blue rounded-full"></div>
-              <div className="w-[16.66px] h-[2px] bg-bg-minty-blue rounded-full"></div>
+              <div className="w-[16.66px] h-[2px] bg-slate-800 rounded-full"></div>
+              <div className="w-[16.66px] h-[2px] bg-slate-800 rounded-full"></div>
+              <div className="w-[16.66px] h-[2px] bg-slate-800 rounded-full"></div>
             </div>
           )}
         </button>

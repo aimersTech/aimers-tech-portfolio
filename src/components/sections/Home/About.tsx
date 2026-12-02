@@ -45,43 +45,29 @@ const AboutUsSection = () => {
   );
 
   return (
-    <section className="bg-black text-white py-16 md:py-20 overflow-hidden relative">
-      {/* Background pattern */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0 bg-[linear-gradient(45deg,transparent_35%,rgba(255,255,255,.1)_35%,rgba(255,255,255,.1)_65%,transparent_65%),linear-gradient(-45deg,transparent_35%,rgba(255,255,255,.1)_35%,rgba(255,255,255,.1)_65%,transparent_65%)] bg-[length:20px_20px]" />
-      </div>
-
+    <section className="bg-slate-50 text-slate-900 py-16 md:py-24 overflow-hidden relative border-b border-slate-100">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
-        <div className="text-center mb-12 md:mb-16 space-y-6">
-          <div className="flex flex-col items-center gap-2">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold">
-              About{" "}
-              <span className="text-cyan-400 decoration-cyan-400 decoration-2">
-                Us
-              </span>
-            </h2>
-            <div className="w-[180px] sm:w-[229px] h-[2px] bg-white mt-1" />
-          </div>
+        <div className="text-center mb-12 md:mb-16 space-y-4">
+          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-blue-700">
+            Who We Are
+          </span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900">
+            About <span className="text-blue-600">Us</span>
+          </h2>
 
-          <p className="text-gray-300 text-base sm:text-lg lg:text-xl max-w-3xl mx-auto leading-relaxed mt-6 sm:mt-[41px] px-2">
+          <p className="text-slate-600 text-base sm:text-lg lg:text-xl max-w-3xl mx-auto leading-relaxed pt-2 px-2">
             We are an optimistic and gratitude-filled group of remote workers
             dedicated to creating a product our customers will use and love.
           </p>
 
-          <div className="flex justify-center mt-12 sm:mt-[90px] mb-16 sm:mb-[130px]">
+          <div className="flex justify-center pt-6 pb-8">
             <Link href="/about">
-              <button className="relative group px-8 py-3 font-semibold rounded-md border-2 border-cyan-400 text-white overflow-hidden hover:cursor-pointer hover:bg-cyan-400 hover:text-black">
-                <span className="relative z-10 flex items-center gap-3">
+              <button className="group px-7 py-3.5 font-semibold rounded-lg bg-blue-600 text-white hover:bg-blue-700 shadow-xs hover:shadow transition-all cursor-pointer">
+                <span className="flex items-center gap-2.5">
                   Know About Us
                   <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform duration-300" />
                 </span>
-                <span
-                  className="absolute bottom-0 right-0 w-5 sm:w-6 h-5 sm:h-6 bg-cyan-400"
-                  style={{
-                    clipPath: "polygon(100% 0, 0 100%, 100% 100%)",
-                  }}
-                ></span>
               </button>
             </Link>
           </div>
@@ -94,7 +80,7 @@ const AboutUsSection = () => {
               {images.map((image, index) => (
                 <div
                   key={index}
-                  className="relative rounded-2xl overflow-hidden mr-4 shadow-2xl flex-shrink-0"
+                  className="relative rounded-2xl overflow-hidden mr-4 shadow-sm border border-slate-200 flex-shrink-0"
                   style={{
                     width:
                       index % 2 === 0
@@ -118,8 +104,8 @@ const AboutUsSection = () => {
           </div>
 
           {/* Fade edges */}
-          <div className="absolute left-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-r from-black to-transparent pointer-events-none z-10"></div>
-          <div className="absolute right-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-l from-black to-transparent pointer-events-none z-10"></div>
+          <div className="absolute left-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-r from-slate-50 to-transparent pointer-events-none z-10"></div>
+          <div className="absolute right-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-l from-slate-50 to-transparent pointer-events-none z-10"></div>
         </div>
 
         {/* === Mobile Carousel === */}
@@ -129,7 +115,7 @@ const AboutUsSection = () => {
               {images.map((image, index) => (
                 <div
                   key={index}
-                  className="relative flex-shrink-0 w-[300px] h-[200px] sm:h-[400px]"
+                  className="relative flex-shrink-0 w-[300px] h-[200px] sm:h-[400px] rounded-xl overflow-hidden mr-3 border border-slate-200"
                 >
                   <Image
                     src={image.url}
@@ -143,8 +129,8 @@ const AboutUsSection = () => {
           </div>
 
           {/* Gradient overlays for mobile */}
-          <div className="absolute left-0 top-0 bottom-0 w-12 bg-gradient-to-r from-black to-transparent pointer-events-none z-10"></div>
-          <div className="absolute right-0 top-0 bottom-0 w-12 bg-gradient-to-l from-black to-transparent pointer-events-none z-10"></div>
+          <div className="absolute left-0 top-0 bottom-0 w-12 bg-gradient-to-r from-slate-50 to-transparent pointer-events-none z-10"></div>
+          <div className="absolute right-0 top-0 bottom-0 w-12 bg-gradient-to-l from-slate-50 to-transparent pointer-events-none z-10"></div>
         </div>
       </div>
     </section>

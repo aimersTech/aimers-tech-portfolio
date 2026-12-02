@@ -30,26 +30,33 @@ const NavbarDowndownMenuItem = ({
   dropdownMenuLink,
   isLastItem = false,
 }: TNavbarDropdownMainMenuProps ) => {
+  void activeBgColor;
+  void activeTextColor;
+  const targetUrl = dropdownMenuLink || "/solutions";
+  const isExternal = targetUrl.startsWith("http");
+
   return (
     <div>
       <Link
-        href={dropdownMenuLink || "/solutions"}
+        href={targetUrl}
+        target={isExternal ? "_blank" : undefined}
+        rel={isExternal ? "noopener noreferrer" : undefined}
         onClick={() => isHovered && setIsHovered(false)}
       >
         <div
           onMouseOver={() => setDropdownMenuIndex(index)}
-          className={`group p-6 pt-[25.5px] pb-[26.5px] ${
-            index === dropdownMenuIndex && activeBgColor
+          className={`group px-5 py-4 rounded-xl ${
+            index === dropdownMenuIndex ? "bg-blue-50" : "hover:bg-slate-50"
           } ${
-            !isLastItem && "border-b border-[#FFFFFF1A]"
-          } flex justify-start items-center gap-2.5 cursor-pointer transition-all duration-[400ms] ease-in-out ${className}`}
+            !isLastItem && "border-b border-slate-100"
+          } flex justify-start items-center gap-2.5 cursor-pointer transition-colors duration-200 ${className}`}
         >
           <ButtonText
             className={` ${
               index === dropdownMenuIndex
-                ? activeTextColor
-                : "text-text-light-blue"
-            } transition-all duration-[400ms] ease-in-out`}
+                ? "text-blue-700"
+                : "text-slate-700"
+            } transition-colors duration-200 font-medium`}
           >
             {dropdownMenuName}
           </ButtonText>

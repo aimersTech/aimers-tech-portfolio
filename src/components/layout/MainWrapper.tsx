@@ -4,9 +4,9 @@ import Navbar from "./Navbar";
 
 export default function MainWrapper({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex flex-col min-h-screen  bg-black  text-[--color-foreground]">
+    <div className="flex flex-col min-h-screen bg-white text-slate-900">
       <Navbar />
-      <main className="flex-1 ">{children}</main>
+      <main className="flex-1">{children}</main>
       <Footer />
     </div>
   )

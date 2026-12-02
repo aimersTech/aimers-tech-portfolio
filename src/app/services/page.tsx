@@ -2,7 +2,7 @@ import WhatWeDoSection from "@/components/sections/Home/WhatWeDo";
 
 function page() {
   return (
-    <div className='bg-black min-h-screen w-full font-sans'>
+    <div className='bg-white text-slate-900 min-h-screen w-full font-dmsans'>
         <WhatWeDoSection/>
     </div>
   );

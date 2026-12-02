@@ -29,19 +29,18 @@ const MenuItem = ({
     if (isLink) {
       if (href === "/") {
         if (pathName === "/") {
-          return "bg-transparent text-text-toxic-blue";
+          return "text-blue-600";
         } else {
           return "";
         }
       } else if (pathName.includes(href)) {
-        return "bg-transparent text-text-toxic-blue";
+        return "text-blue-600";
       } else {
         return "";
       }
     } else {
-      
       if (pathName.includes(children!.toString()?.toLowerCase())) {
-        return "!bg-transparent text-text-toxic-blue";
+        return "text-blue-600";
       } else {
         return "";
       }
@@ -57,8 +56,8 @@ const MenuItem = ({
             pathName,
             href || "/",
             isLink
-          )} hover:bg-transparent ${isMobile ? "px-5" : "px-3 min-[1400px]:px-6"
-            } py-3 text-text-light-blue hover:text-text-dark-blue text-base leading-[130%] font-bold flex justify-center items-center gap-1.5 transition-all duration-[400ms] ease-in-out`}
+          )} hover:bg-transparent ${isMobile ? "px-5" : "px-3 min-[1400px]:px-5"
+            } py-2.5 text-slate-700 hover:text-blue-600 text-[15px] leading-[130%] font-semibold flex justify-center items-center gap-1.5 transition-colors duration-200`}
         >
           <span>{children}</span>
           {isIcon &&
@@ -75,8 +74,8 @@ const MenuItem = ({
             pathName,
             href || "/",
             isLink
-          )} ${isMobile ? "px-6" : "px-3 min-[1400px]:px-6"} ${isHovered && "!bg-transparent !text-text-dark-blue"
-            } py-3 text-text-light-blue hover:text-text-dark-blue text-base leading-[130%] font-bold flex justify-center items-center gap-1.5 transition-all duration-[400ms] ease-in-out cursor-pointer`}
+          )} ${isMobile ? "px-6" : "px-3 min-[1400px]:px-5"} ${isHovered && "!text-blue-600"
+            } py-2.5 text-slate-700 hover:text-blue-600 text-[15px] leading-[130%] font-semibold flex justify-center items-center gap-1.5 transition-colors duration-200 cursor-pointer`}
         >
           <span>{children}</span>
           <span className="w-[16px] h-[23px] flex justify-center items-center">

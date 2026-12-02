@@ -11,50 +11,53 @@ import { WorkflowIcon, StarIcon } from "lucide-react";
 
 function OurProcessSection() {
   return (
-    <div className="bg-black min-h-screen w-full font-sans">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 ">
+    <section className="bg-slate-50 border-b border-slate-100 w-full font-dmsans py-16 md:py-24">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center py-16">
-          <h2 className="text-white text-4xl md:text-5xl underline font-semibold mb-6">
-            Our <span className="text-[#00D9FF]">Process</span>
+        <div className="text-center mb-14">
+          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-blue-700 mb-2">
+            How We Work
+          </span>
+          <h2 className="text-slate-900 text-3xl md:text-5xl font-bold tracking-tight mb-4">
+            Our <span className="text-blue-600">Process</span>
           </h2>
-          <p className="text-white text-base lg:text-xl max-w-2xl mx-auto leading-relaxed">
-            A proven methodology that ensures successful project delivery from{" "}
-            <br />
-            concept to completion
+          <p className="text-slate-600 text-base lg:text-lg max-w-2xl mx-auto leading-relaxed">
+            A proven methodology that ensures successful project delivery from
+            concept to completion.
           </p>
         </div>
 
         {/* Timeline */}
-        <div className="relative pb-16">
-          <div className="absolute left-8 lg:left-1/2 lg:-translate-x-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-[#1DE5DB] via-[#1DE5DB]/60 to-[#1DE5DB]/20"></div>
-
-          <VerticalTimeline>
+        <div className="relative">
+          <VerticalTimeline lineColor="#e2e8f0">
             {OurProcess.map((step, index) => (
               <VerticalTimelineElement
                 key={index}
                 className="vertical-timeline-element--work"
                 iconStyle={{
-                  background: "#1DE5DB",
-                  color: "#fff",
+                  background: "#2563eb",
+                  color: "#ffffff",
+                  boxShadow: "0 0 0 4px #eff6ff",
                 }}
                 icon={<WorkflowIcon />}
                 contentStyle={{
-                  background: "#111827", // dark gray background
-                  color: "#fff",
-                  border: "1px solid rgba(29,229,219,0.4)",
-                  borderRadius: "12px",
+                  background: "#ffffff",
+                  color: "#0f172a",
+                  border: "1px solid #e2e8f0",
+                  borderRadius: "16px",
+                  boxShadow: "0 1px 3px 0 rgb(15 23 42 / 0.05)",
                 }}
-                contentArrowStyle={{ borderRight: "7px solid #1DE5DB" }}
+                contentArrowStyle={{ borderRight: "7px solid #e2e8f0" }}
                 date={`Step ${step.step}`}
+                dateClassName="text-slate-500 font-semibold"
               >
-                <h3 className="vertical-timeline-element-title text-lg md:text-xl font-semibold text-[#1DE5DB]">
+                <h3 className="vertical-timeline-element-title text-lg md:text-xl font-bold text-slate-900">
                   {step.title}
                 </h3>
-                <p className="text-gray-300 mt-2 text-sm md:text-base">
+                <p className="text-slate-600 mt-2 text-sm md:text-base leading-relaxed">
                   {step.description}
                 </p>
-                <ul className="list-disc list-inside mt-3 text-gray-400 text-sm md:text-base space-y-1">
+                <ul className="list-disc list-inside mt-3 text-slate-600 text-sm md:text-base space-y-1">
                   {step.options.map((option, i) => (
                     <li key={i}>{option}</li>
                   ))}
@@ -64,13 +67,17 @@ function OurProcessSection() {
 
             {/* End marker */}
             <VerticalTimelineElement
-              iconStyle={{ background: "rgb(16, 204, 82)", color: "#fff" }}
+              iconStyle={{
+                background: "#059669",
+                color: "#ffffff",
+                boxShadow: "0 0 0 4px #d1fae5",
+              }}
               icon={<StarIcon />}
             />
           </VerticalTimeline>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 

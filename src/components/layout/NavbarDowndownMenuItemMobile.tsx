@@ -28,21 +28,27 @@ const NavbarDowndownMenuItemMobile = ({
   secondaryClassName?: string;
   isOverview?: boolean;
 }) => {
+  const targetUrl = dropdownMenuLink || "/services";
+  const isExternal = targetUrl.startsWith("http");
+
   return (
     <div>
       <Link
         onClick={() => setIsOpen && setIsOpen(false)}
-        href={dropdownMenuLink || "/services"}
+        href={targetUrl}
+        target={isExternal ? "_blank" : undefined}
+        rel={isExternal ? "noopener noreferrer" : undefined}
       >
         <div
-          className={`group hover:bg-bg-light-blue flex justify-start sm:justify-center items-center gap-[17px] cursor-pointer transition-all duration-[400ms] ease-in-out ${className}`}
+          className={`group hover:bg-blue-50 flex justify-start sm:justify-center items-center gap-[17px] cursor-pointer transition-colors duration-200 ${className}`}
         >
           <div
-            className={`mx-5 py-[18.5px] w-full flex justify-start sm:justify-center items-center gap-[17px] ${!isLastItem && "border-b border-[#FFFFFF1A]"
+            className={`mx-5 py-4 w-full flex justify-start sm:justify-center items-center gap-[17px] ${!isLastItem && "border-b border-slate-100"
               }`}
           >
             <Button
-              className={`!text-[16px] text-text-light-blue group-hover:text-text-dark-blue transition-all duration-[400ms] ease-in-out ${secondaryClassName}`}
+              variant="ghost"
+              className={`!text-[15px] text-slate-700 group-hover:text-blue-700 transition-colors duration-200 ${secondaryClassName}`}
             >
               {dropdownMenuName}
             </Button>

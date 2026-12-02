@@ -11,8 +11,8 @@ const TechStory = () => {
   // Replace these URLs with your actual image paths
 
   return (
-    <section className="bg-black text-white min-h-screen relative overflow-hidden container mx-auto">
-      <div className=" py-16 lg:pt-0 lg:pb-10 relative z-10">
+    <section className="bg-slate-50 rounded-3xl border border-slate-200 text-slate-900 min-h-[760px] relative overflow-hidden container mx-auto px-6 sm:px-10 mb-16">
+      <div className="py-16 lg:pt-12 lg:pb-12 relative z-10">
         <div className="grid xl:grid-cols-2 gap-12 xl:gap-10 items-center">
           {/* Left Content */}
           <div className="hidden xl:block">
@@ -86,15 +86,18 @@ const TechStory = () => {
           </div>
 
           {/* Right Content - Image Grid */}
-          <div className="space-y-[37px] text-center xl:text-left order-1 xl:order-2">
-            <div className="space-y-4 ">
-              <h1 className="text-[30px] lg:text-[40px] font-bold leading-tight">
-                Aimers Tech Global -  <span className="text-cyan-400">Our Story</span>
-              </h1>
-              <div className='border-1 xl:w-[580px] lg:w-[600px] md:w-[460px]  bg-white -mt-2 mx-auto xl:mx-0'></div>
+          <div className="space-y-8 text-center xl:text-left order-1 xl:order-2">
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-semibold uppercase tracking-widest text-blue-700">
+                Our Journey
+              </span>
+              <h2 className="text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-slate-900">
+                Aimers Tech Global - <span className="text-blue-600">Our Story</span>
+              </h2>
+              <div className='h-1 w-20 bg-blue-600 rounded-full mx-auto xl:mx-0'></div>
             </div>
 
-            <p className="text-gray-300 text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto xl:mx-0">
+            <p className="text-slate-600 text-base md:text-lg leading-relaxed max-w-2xl mx-auto xl:mx-0">
               Founded on July 13th, 2025, Aimers Tech Global emerged as a bold startup with a mission to merge creativity with technology in meaningful ways. What began as a small team of passionate innovators has grown into a multidisciplinary company working across UI/UX design, UX research, AI-powered development, and full-stack software solutions.
               <br />
               <br />

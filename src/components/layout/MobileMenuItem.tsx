@@ -32,19 +32,18 @@ const MobileMenuItem = ({
     if (isLink) {
       if (href === "/") {
         if (pathName === "/") {
-          return "bg-[#D0FF7333] text-text-toxic-blue !mx-0";
+          return "bg-blue-50 text-blue-700 !mx-0";
         } else {
           return "";
         }
       } else if (pathName.includes(href)) {
-        return "bg-[#D0FF7333] text-text-toxic-blue !mx-0";
+        return "bg-blue-50 text-blue-700 !mx-0";
       } else {
         return "";
       }
     } else {
- 
       if (pathName.includes(children!.toString()?.toLowerCase())) {
-        return "!bg-[#D0FF7333] text-text-toxic-blue !mx-0";
+        return "!bg-blue-50 text-blue-700 !mx-0";
       } else {
         return "";
       }
@@ -61,9 +60,9 @@ const MobileMenuItem = ({
             pathName,
             href || "/",
             isLink
-          )} hover:bg-bg-light-blue text-text-light-blue hover:text-text-dark-blue text-base leading-[130%] font-bold flex justify-start sm:justify-center items-center gap-1.5 transition-all duration-[400ms] ease-in-out`}
+          )} hover:bg-slate-50 text-slate-800 hover:text-blue-600 text-base leading-[130%] font-semibold flex justify-start sm:justify-center items-center gap-1.5 transition-colors duration-200`}
         >
-          <div className="mx-5 py-[21px] w-full flex justify-between sm:justify-center items-center gap-1.5 border-b border-white/10">
+          <div className="mx-5 py-[21px] w-full flex justify-between sm:justify-center items-center gap-1.5 border-b border-slate-100">
             <span>{children}</span>
             {isIcon &&
               (isHovered ? (
@@ -75,15 +74,13 @@ const MobileMenuItem = ({
         </Link>
       ) : (
         <div
-          // onMouseOver={() => setIsHovered && setIsHovered(true)}
-          // onClick={() => setIsHovered && setIsHovered(true)}
           className={`group ${getActiveClass(pathName, href || "/", isLink)} ${
-            isHovered && "!bg-bg-light-blue !text-text-dark-blue !mx-0"
-          } hover:!bg-bg-light-blue text-text-light-blue hover:text-text-dark-blue text-base leading-[130%] font-bold flex justify-between sm:justify-center items-center gap-1.5 transition-all duration-[400ms] ease-in-out cursor-pointer`}
+            isHovered && "!bg-blue-50 !text-blue-700 !mx-0"
+          } hover:!bg-slate-50 text-slate-800 hover:text-blue-600 text-base leading-[130%] font-semibold flex justify-between sm:justify-center items-center gap-1.5 transition-colors duration-200 cursor-pointer`}
         >
           <div
             className={`mx-5 py-[21px] w-full flex justify-between sm:justify-center items-center gap-1.5 ${
-              !isLastItem && "border-b border-white/10"
+              !isLastItem && "border-b border-slate-100"
             }`}
           >
             <span>{children}</span>
