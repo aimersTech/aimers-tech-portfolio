@@ -1,10 +1,7 @@
-## Aimers Tech Portfolio is Under Development
+## Aimers Tech Portfolio
 
 # Author
- - Yeasin Howlader Emon
  - Rezuan Alam Rean
  - Tahsin Ferdous
  - Rayhan Shorker
  - Naeem Biswass Niloy
-
-##
